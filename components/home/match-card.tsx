@@ -88,7 +88,7 @@ export function MatchCard({
         <Link href={`/match/${match.id}`} className={MATCH_LINK_FOCUS_CLASSES}>
             <GlowCard
                 variant={isLive ? "success" : "default"}
-                className={`h-full flex flex-col transition-opacity duration-300 ${isCompleted ? "opacity-60 hover:opacity-100" : ""
+                className={`h-full flex flex-col transition-opacity duration-300 ${isCompleted ? "opacity-90 [@media(hover:hover)]:opacity-75 [@media(hover:hover)]:hover:opacity-100" : ""
                     }`}
             >
                 {/* Header / Badges */}
