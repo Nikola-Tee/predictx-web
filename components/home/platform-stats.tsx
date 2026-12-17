@@ -156,7 +156,7 @@ export function HomePlatformStats() {
 
   const shouldAnimate = hasAnimated;
 
-  const { platformStats } = useMockData();
+  const platformStats = useMockData((s) => s.platformStats);
 
   const stats = [
     {
