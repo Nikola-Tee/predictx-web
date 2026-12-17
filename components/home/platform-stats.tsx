@@ -5,7 +5,7 @@ import { motion, useInView, useReducedMotion } from "framer-motion";
 import { Shield, Activity, Users, Trophy, type LucideIcon } from "lucide-react";
 import { GlowCard } from "@/components/shared/glow-card";
 import { GlowIcon } from "@/components/shared/glow-icon";
-import { AnimatedCounter } from "@/components/shared/animated-counter";
+import { AnimatedCounter, formatValue } from "@/components/shared/animated-counter";
 import { useMockData } from "@/hooks/use-mock-data";
 
 // ── Stat Card ─────────────────────────────────────────────────────────────────
@@ -94,7 +94,7 @@ function StatCard({
                 />
               ) : (
                 <span className="font-mono">
-                  {prefix}0{suffix}
+                  {prefix}{formatValue(value, format)}{suffix}
                 </span>
               )}
             </div>
