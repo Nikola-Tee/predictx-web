@@ -62,17 +62,17 @@ export function MobileBottomNav() {
             key={item.label}
             href={item.href}
             aria-current={active ? "page" : undefined}
-            className="flex flex-col items-center justify-center flex-1 group min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md py-1"
+            className="flex flex-col items-center justify-center flex-1 min-w-0 px-0.5 group min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md py-1"
           >
             <Icon
-              className={`h-6 w-6 transition-all duration-300 motion-reduce:transition-none ${
+              className={`h-5 w-5 sm:h-6 sm:w-6 shrink-0 transition-all duration-300 motion-reduce:transition-none ${
                 active
                   ? "text-primary glow-cyan scale-110"
                   : "text-muted-foreground group-hover:text-primary scale-100"
               }`}
             />
             <span
-              className={`text-xs mt-1 transition-all duration-300 motion-reduce:transition-none ${
+              className={`text-[10px] sm:text-xs leading-tight mt-1 truncate max-w-full transition-all duration-300 motion-reduce:transition-none ${
                 active
                   ? "text-primary opacity-100"
                   : " group-hover:opacity-100 text-muted-foreground"
@@ -88,19 +88,19 @@ export function MobileBottomNav() {
         type="button"
         aria-label={isConnected ? "Open wallet controls" : "Connect wallet"}
         onClick={handleWalletClick}
-        className={`flex flex-col items-center flex-1 group min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md py-1 ${
+        className={`flex flex-col items-center justify-center flex-1 min-w-0 px-0.5 group min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md py-1 ${
           isConnected ? "text-primary" : ""
         }`}
       >
         <WalletIcon
-          className={`h-6 w-6 transition-all motion-reduce:transition-none ${
+          className={`h-5 w-5 sm:h-6 sm:w-6 shrink-0 transition-all motion-reduce:transition-none ${
             isConnected
               ? "text-primary glow-cyan"
               : "text-muted-foreground group-hover:text-primary"
           }`}
         />
         <span
-          className={`text-xs mt-1 ${
+          className={`text-[10px] sm:text-xs leading-tight mt-1 truncate max-w-full ${
             isConnected
               ? "text-primary"
               : "text-muted-foreground group-hover:text-primary"
